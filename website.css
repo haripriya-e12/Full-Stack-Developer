@@ -1,0 +1,384 @@
+*{
+    margin:0;
+    padding:0;
+}
+.nav1{
+    padding:0;
+    width:100%;
+    display:flex;
+    align-items: center;
+    background-color: white;
+}
+.wix{
+    font-family: cursive;
+    width: 125px;
+    padding:5px 30px;
+}
+.icon{
+    font-size:20px;
+    width:375px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+.p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 17px;
+    width:375px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.R{
+    font-size: 18px;
+    width:125px;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+.edit{
+    
+    width:150px;
+    padding:15px 5px;
+    font-size: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border-radius: 10px;
+    color:white;  
+}
+.edit:hover {
+    background-color:blue;
+}
+a{
+    text-decoration: underline;
+    color:black;
+    text-decoration-color: black;
+}
+nav {
+    position:fixed;
+    display: flex;
+
+}
+.bloom {
+    justify-content: left;
+    font-family: cursive;
+    color:white
+}
+.apc {
+    display:flex;
+    margin:10px 20px 10px 950px;
+    background-color: rgb(240, 235, 230);
+    border-radius: 20px;
+    padding:10px 10px;
+    gap:20px; 
+}
+.img{
+    display:flex;
+}
+.ch1{
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    width:99%;
+    height:900px;
+    background-image:url("https://static.wixstatic.com/media/c837a6_f33f271124754e1b9d249689845a9070~mv2.png/v1/fill/w_1053,h_914,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Frame%2031_2.png");
+}
+.ch1 h2{
+    color:white;
+    font-size: 100px;
+    font-family: cursive;
+    font-weight: 1200px;
+    padding:70px;
+}
+.ch1 p{
+    color:white;
+    font-size:20px;
+    padding-left: 30px;
+}
+.ch1 h6{
+    width:125px;
+    align-items: center;
+    border:1px ridge black;
+    background-color: #d7f0b4;
+    padding:10px;
+    margin-left:30px;
+    font-size: 14px;
+    border-radius: 10px;
+
+}
+.parent{
+    display:flex;
+    width:50px;
+    height:500px; 
+
+}
+
+.parent1{
+    display:flex;
+    width:100%;
+    height:570px;
+    background-color: #FFFFF3;
+    gap:30px;
+}
+.left{
+    width:50%;
+    
+}
+.left img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    padding:30px;
+}
+.right{
+    width:50%;
+    text-align: center;
+    padding:300px 50px 100px 50px;
+}
+.A{
+    font-family: cursive;
+    font-weight:bold;
+}
+.At{
+    font-family: 'Times New Roman', Times, serif;
+}
+.parent2{
+    width:100%;
+    height:125px;
+    background-color:#f5ecd9;
+    padding:40px;
+}
+.L{
+    font-family: cursive;
+    font-weight: bold;
+}
+.parent3{
+    display:flex;
+    width:100%;
+    height:450px;
+    justify-content: space-around;
+    margin:0px 20px;
+    gap:5px;
+    background-color:#f5ecd9
+}
+.c{
+    background-color: #d1c3f6;
+    width:30%;
+    /* border-radius: 30px; */
+    border-top-right-radius: 70px;
+    border-bottom-left-radius: 60px;
+    padding:10px;
+}
+.creative{
+    background-color: #d1c3f6;
+    width:220px;
+    padding:1px 10px
+}
+.daily{
+    background-color: #d1c3f6;
+    padding:1px 10px;
+    
+}
+.c img{
+    margin-top:40px;
+    
+}
+.pl{
+    
+    background-color:#FFFFF3;
+    width:30%;
+    /* border-radius: 30px; */
+    border-top-right-radius: 70px;
+    border-bottom-left-radius: 60px;
+    padding:10px;
+}
+.play{
+    background-color: #FFFFF3;
+    width:220px;
+    padding:1px 10px;
+}
+.intro{
+    background-color: #FFFFF3;
+    padding:1px 10px;
+}
+.pl img{
+    margin-top: 22px;
+}
+.na{
+    width:30%;
+    background-color:#d7f0b4;
+    border-top-right-radius: 70px;
+    border-bottom-left-radius: 60px;
+    padding:10px;
+}
+.na img{
+    margin-top:32px;
+}
+.the{
+    background-image: url("https://static.wixstatic.com/media/c837a6_a79f8673c7214cb09b19fcbbdd102559~mv2.png/v1/fill/w_1053,h_927,fp_0.46_0.01,q_90,usm_0.66_1.00_0.01,enc_auto/Kindergarten_Gemini%203%20(Nano%20Banana%20Pro)_2026-03-29_16-08-14.png");
+    background-size:cover;
+    background-position:center;
+    height:600px;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:black;
+}
+.the h1{
+    font-size:45px;
+    font-weight: bold;
+}
+.the h4{
+    font-size: 22px;
+    line-height:1.6;
+    max-width: 550px;
+}
+.what{
+    width:100%;
+    height:150px;
+    background-color: #FFFFF3;
+    text-align: center;
+    font-family: cursive;
+    padding-top: 250px;
+}
+.parent4{
+    display:flex;
+    width:100%;
+    height:300px;
+    gap:40px;
+    background-color: #FFFFF3;
+    
+}
+.left1{
+    margin: 0px 30px 0px 170px;
+    width:45%;
+    height:220px;
+    border-radius: 20px;
+    background-color: #d1c3f6;
+}
+.left1 h3{
+    padding:20px;
+}
+.left1 p{
+    padding:20px;
+    font-size: 20px;
+}
+.right1{
+    margin:0px 130px 0px 30px;
+    background-color: rgb(208, 173, 131);
+    width:50%;
+    height:300px;
+    border-radius: 20px;
+}
+.right1 h3{
+    padding:20px;
+}
+.right1 p{
+    padding:20px;
+    font-size: 20px;
+}
+.parent5{
+    background-color:#FFFFF3;
+    height:300px;
+}
+.center{
+    margin-top:20px;
+    margin-left: 30%;
+    width:450px;
+    height:250px;
+    background-color: #d7f0b4;
+    border-radius: 20px;
+}
+.center h3{
+    padding:20px;
+}
+.center p{
+    padding:20px;
+    font-size:20px;
+}
+.parent6{
+    width:100%;
+    height:120px;
+    background-color: hwb(34 80% 6%);
+}
+.parent6 h1{
+    padding:10px;
+    font-family: cursive;
+    font-size:xx-large;
+    font-weight: bold;
+}
+.parent7{
+    display:flex;
+    width:99%;
+    height:400px;
+    gap:50px;
+    background-color: hwb(34 80% 6%);
+}
+.ch2{
+    width:500px;
+    height:350px;
+    margin-left: 60px;
+}
+.ch2 img{
+    width:500px;
+    height:350px;
+}
+.parent8{
+    background-image: url("https://static.wixstatic.com/media/cdb59dfbffc24e35b632f84094bd97e5.jpg/v1/fill/w_458,h_400,fp_0.50_0.50,q_80,enc_auto/Stacked%20Wooden%20Planks.jpg");
+    background-size:cover;
+    background-position:center;
+    height:600px;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:black; 
+}
+.parent8 h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:70px;
+    color:white;
+}
+.parent8 p{
+    border:1px ridge black;
+    background-color: #d7f0b4;
+    border-radius: 20px;
+    width:100px;
+    padding:10px;
+    color:black;
+    font-size: 18px;
+}
+.parent9 {
+    width:100%;
+    height:150px;
+    background-color: #f2f0ec;
+}
+.parent9 h1{
+    font-family: cursive;
+    font-size: 50px;
+    padding-top:40px;
+    padding-left:50px;
+}
+.parent10{
+    display:flex;
+    height:100px;
+    width:100%;
+    background-color:#f2f0ec;
+    justify-content:space-around;
+}
+.parent11{
+    padding-left:30px;
+    width:100%;
+    height:70px;
+    background-color: #f2f0ec;
+}
+
+
